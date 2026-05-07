@@ -1,0 +1,289 @@
+@charset "UTF-8";
+* {
+	margin: 0px;
+	padding: 0px;
+	font-family:Montserrat;
+	
+}
+body {
+	background-color: black;
+	}
+
+.cabecera{
+	width: 100%;
+	left: auto;
+	background-color:#D9D9D9;
+	height: 90px;;
+	color: #E50C42;
+	font-size: 1em;
+	font-weight: none;
+	padding:1px;
+	position: fixed;
+	z-index: 1000;
+}
+.logo {
+	width: 4%;
+	vertical-align: middle;
+	}
+h1 {
+
+	text-align: center;
+	padding-left: 1%;
+	
+
+}
+.cabecera h1 {
+		font-family:"Ballet", cursive;
+}
+nav {
+	background-color:#E50C42;
+	height: 80px;
+	width: 100%;
+}
+
+nav ul {
+	float: right;
+	margin-right: 20px;
+}
+nav ul li {
+	display: inline-block;
+	line-height: 80px;
+	margin: 0px 5px;
+	z-index: 3;
+}
+nav ul li a {
+	color:white;
+	font-size: 17px;
+	padding: 7px 13px;
+	border-radius: 20px;
+	text-transform: uppercase;
+	z-index: 8;
+}
+
+nav ul li a:hover {
+	background-color:#FF7FB9;
+	transition: .5s;
+}
+
+.contenedorprincipal{
+	display:grid;
+	width:100%;
+	margin-left:auto;
+	margin-right: auto;
+	grid-row-gap: 0px;
+	grid-column-gap: 20px;
+	flex-wrap: wrap;
+	text-align: left;
+	
+}
+
+.titulo {
+	background-color:#D9D9D9;
+	font-size: 1em;
+	text-align: center;
+	color: #E50C42;
+	padding-left: 20px;
+	padding: 10px;
+	font-family: Constantia, "Lucida Bright", "DejaVu Serif", Georgia, "serif";
+	position:fixed;
+	width: 100%;
+	z-index: 1000;
+}
+.titulo h1 {
+	font-family:"Monsieur La Doulaise", cursive;
+	}
+.galeria1 {
+	display:grid;
+	width: 100vw;
+	gap: 20px;
+}
+
+.galeria1>div {
+	width: 100%;
+	height:100vh;
+	background-image:url("imagenes/fondonegro.jpg");
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size:contain;
+	background-position: center;
+	
+}
+.gal2 {
+	color: #E50C42;
+	font-size: 6EM;
+	text-align: center;
+	background-color:black;
+	padding: 20px;
+	
+	
+}
+.gal2 h3 {
+	font-family: "Ballet", cursive;
+}
+.grafico {
+	background-image:url("imagenes/patron.png");
+	background-repeat: repeat-x;
+	widht:100%;
+	height:auto;
+	
+}
+.galeria2 {
+	display: grid;
+	/*grid-template-columns: 1fr 1fr 1fr;*/
+	/*grid-template-columns: repeat(3,1fr);*/
+	/*grid-template-columns: 33.33% 33.33% 33.33%;*/
+	/*grid-template-columns: 465px 465px 465px;*/
+	grid-template-columns: auto auto auto auto;
+	grid-column-gap: 0px;
+	grid-row-gap: 5px;
+	
+}
+.galeria2card img {
+	width: 250px;
+	height:auto;
+	display: block;
+}
+
+
+.galeria2card p{
+	display:flex;
+	justify-content: center;
+	width: auto;
+	max-width: 400px;
+	color: white;
+	
+}
+
+.galeria2card {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	background-color:#E50C42;
+	text-align:center;
+	padding: 10px;
+	transition: all 0.25s;
+	color:white;
+}
+
+.galeria2 .galeria2card:hover{
+	transform: translateY(-15px);
+	
+}
+.galeria3 {
+	display: grid;
+	/*grid-template-columns: 1fr 1fr 1fr;*/
+	/*grid-template-columns: repeat(3,1fr);*/
+	/*grid-template-columns: 33.33% 33.33% 33.33%;*/
+	/*grid-template-columns: 465px 465px 465px;*/
+	grid-template-columns: auto auto auto;
+	grid-column-gap: 0px;
+	grid-row-gap: 5px;
+
+}
+.galeria3card img {
+	width: 250px;
+	height:auto;
+	display: block;
+}
+
+
+.galeria3card p{
+	display:flex;
+	justify-content: center;
+	width: auto;
+	max-width: 400px;
+	color: white;
+	
+}
+
+.galeria3card {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	background-color:black;
+	text-align:center;
+	padding: 10px;
+	transition: all 0.25s;
+	color:white;
+}
+
+.galeria3 .galeria3card:hover{
+	transform: translateY(-15px);
+	}
+.gal3 {
+	color: #E50C42;
+	font-size: 6EM;
+	text-align: center;
+	background-color:white;
+	padding: 20px;
+	
+}
+.gal3 h3 {
+	font-family: "Ballet", cursive;
+	}
+.galeria4 {
+	display: grid;
+	/*grid-template-columns: 1fr 1fr 1fr;*/
+	/*grid-template-columns: repeat(3,1fr);*/
+	/*grid-template-columns: 33.33% 33.33% 33.33%;*/
+	/*grid-template-columns: 465px 465px 465px;*/
+	grid-template-columns: auto auto auto;
+	grid-column-gap: 0px;
+	grid-row-gap: 5px;
+	align-items: center;
+
+}
+.galeria4card img {
+	width:80%;
+	height:auto;
+	display: block;
+}
+
+
+.galeria4card p{
+	display:flex;
+	justify-content: center;
+	width: auto;
+	max-width: 400px;
+	color: white;
+	
+}
+
+.galeria4card {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	background-color:white;
+	text-align:center;
+	padding: 10px;
+	transition: all 0.25s;
+	color:white;
+}
+
+.galeria4 .galeria4card:hover{
+	transform: translateY(-15px);
+	}
+.gal3 {
+	color: #E50C42;
+	font-size: 6EM;
+	text-align: center;
+	background-color:white;
+	padding: 10px;
+	
+}
+.gal3 h3 {
+	font-family: "Ballet", cursive;
+	}
+
+.pie {
+	clear: both;
+	position: relative;
+	/*top: 200px;*/
+	background-color: black;
+	color: white;
+	padding: 3%;
+	text-align: center;
+}

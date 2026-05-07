@@ -1,0 +1,145 @@
+@charset "UTF-8";
+* {
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+}
+.cabecera{
+	top: 0;
+	width: 100%;
+	left: auto;
+	background-color:#D9D9D9;
+	height: 10%;
+	color: #E50C42;
+	font-size: 1em;
+	font-weight: none;
+	padding:1px;
+	position: fixed;
+	z-index: 1000;
+}
+.logo {
+	width: 4%;
+	vertical-align: middle;
+	
+}
+h1 {
+
+	text-align: center;
+	
+	
+
+}
+.cabecera h1 {
+		font-family:"Ballet", cursive;
+}
+nav {
+	background-color:#E50C42;
+	height: 80px;
+	width: 100%;
+	font-family: "Montserrat", sans-serif;
+}
+
+nav ul {
+	float: right;
+	margin-right: 20px;
+}
+nav ul li {
+	display: inline-block;
+	line-height: 80px;
+	margin: 0px 5px;
+	z-index: 3;
+}
+nav ul li a {
+	color:white;
+	font-size: 17px;
+	padding: 7px 13px;
+	border-radius: 20px;
+	text-transform: uppercase;
+	z-index: 8;
+}
+
+nav ul li a:hover {
+	background-color:#FF7FB9;
+	transition: .5s;
+}
+h2 {
+	text-align: center;
+	font-family:"Ballet", cursive;
+	color:#E50C42;
+	font-size: 4em;
+	padding-top: 30px;
+}
+body {
+	background-color:black;
+}
+div form {
+	background-image:url("imagenes/fondonegro.png");
+	background-position: center center;
+	background-color:black;
+	margin-top:50px;
+	padding-top:2%;
+	padding-bottom: 5%;
+	width: 1700px;
+	margin-left: auto;
+	margin-right:auto;
+	opacity:0.8;
+}
+div li {
+	font-family: "Montserrat", sans-serif;
+	color:white;
+	font-size:24px;
+	list-style: none;
+	padding-left: 10%;
+
+}
+div ul li input{
+	text-transform: uppercase;
+	font-family: "Montserrat", sans-serif;
+	font-size: 18px;
+	margin-bottom: 2%;
+	
+}
+#Enviar {
+	font-size: 24px;
+	width: 250px;
+	text-align:center;
+	float: right;
+	margin-right: 12%;
+}
+#Enviar:hover {
+	background-color:#E50C42;
+	color: white;
+}
+form:hover {
+	opacity: 1;
+	
+}
+#asunto {
+	font-size: 20px;
+	width: 250px;
+	text-align:center;
+}
+#mensaje {
+	font-size: 24px;
+	width:550px;
+	text-align: left;
+	margin-top: 10px;
+}
+h2 {
+	text-align: center;
+	font-family:"Ballet", cursive;
+	color: white;
+	margin: 2%;
+	font-size: 6em;
+	padding-top: 120px;
+}
+.mapa, #formularioGoogle {
+	display: flex;
+	justify-content: center;
+	margin-top:5%;
+	
+}
+iframe {
+	text-align: center;
+	
+}

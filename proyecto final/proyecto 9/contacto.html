@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Contactos</title>
+<link href="estilos.css" rel="stylesheet" type="text/css">
+	<!--Nombre: Gabriela Sarai Calixto Juarez. Fecha: 17/04/2026-->
+</head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Monsieur+La+Doulaise&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<body>
+	<header class="cabecera">
+	<h1 class="montserrat-"> <a href="../proyecto5/index.html">
+
+			<img src="imagenes/logostar.png" alt="Logo" class="logo">
+		</a>gaby blu </h1>
+		<nav>
+		<ul>
+			<li><a href="../proyecto5/index.html">Inicio</a> </li>
+			<li><a href="../proyecto5/index.html#sobremi">Sobre mí</a> </li>
+			<li><a href="../proyecto6/galeria.html">Galería</a> </li>
+			<li><a href="contacto.html">Contacto</a> </li>
+		</ul>
+		</nav>
+	</header>
+	<h2>Contacto </h2>
+	<div>
+	<form action="mailto:gaby.sarai71@gmail.com" method="post" enctype="text/plain" id="formulario" autocomplete="on" title="&lt;ul&lt;">
+	  <ul>
+		<li> 
+			
+			<label for="nombre">Nombre o nombres</label>
+			<br>
+			<input name="nombre" type="text" id="nombre" title="Nombre" size="50">
+		</li>
+		<li> 
+			<label for="apellido_pa">Apellido Paterno </label>
+			<br>
+			<input name="apellido_pa" type="text" id="apellido_pa" title="Apellido_paterno" size="50">
+		
+		</li>
+		<li> 
+			<label for="apellido_ma">Apellido Materno </label>
+			<br>
+			<input name="apellido_ma" type="text" id="apellido_ma" title="Apellido_materno" size="50">
+		
+		</li>
+		  
+		  <li>
+			  <label for="correo_e">Correo electrónico</label>
+		  <input name="correo_e" type="email" id="correo_e" title="Correo electónico" size="35" maxlength="50">
+	    </li>
+		  <li>
+		  <label for="asunto">Asunto</label>
+			  <select name="asunto" size="1" id="asunto">
+			    <option value="cot">Cotización</option>
+			    <option value="ase">Asesoría</option>
+			    <option value="men">Mensaje</option>
+			    <option value="acl">Aclaración</option>
+			  </select>
+		  
+		  
+	    </li>
+	    <li>
+		  <label for="mensaje"></label>
+			  <textarea name="mensaje" cols="50" rows="3" maxlength="300" id="mensaje" title="Mensaje"></textarea>
+		  </li>
+		  <input name="Enviar" type="submit" id="Enviar" form="formulario" formaction="mailto:gaby.sarai71@gmail.com" formmethod="POST" formtarget="_blank" title="Enviar" value="Enviar">
+		  
+		  
+		  
+	</ul>	
+	</form>
+</div>
+	
+	<h2>Ubicación </h2>
+	<div class="mapa">
+	<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8390.173467922543!2d-99.25415651466683!3d19.48917792670421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d203f8edba1d87%3A0x620ff68fef19bda5!2sFES%20Acatl%C3%A1n.%20Entrada%20Principal%20peatonal.!5e0!3m2!1ses-419!2smx!4v1776462431120!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+	</div>
+	
+	<div id="formularioGoogle"> 
+	<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfv5Izm8oekUUv1EGDPSYAaDmN2CUcRAhW_ALMOm_9LbF2nJw/viewform?embedded=true" width="640" height="1079" frameborder="0" marginheight="0" marginwidth="0">Cargando…</iframe>
+	</div>
+	
+	<br>
+	
+</body>
+</html>
